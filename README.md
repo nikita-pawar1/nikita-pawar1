@@ -16,8 +16,6 @@
 <h4 align="left">Database:</h4>
 <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=nikita-pawar1&show_icons=true&locale=en&layout=compact" alt="nikita-pawar1" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=nikita-pawar1&show_icons=true&locale=en" alt="nikita-pawar1" /></p>
 
 
